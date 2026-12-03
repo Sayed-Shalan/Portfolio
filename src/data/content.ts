@@ -380,7 +380,7 @@ export const experience = [
     company: 'Web7soft · Freelance',
     title: 'Flutter Team Lead (Senior Flutter Developer)',
     period: 'Apr 2023 — Jun 2024',
-    points: ['Owned architecture and code review for cross-platform Flutter applications for US-based clients, and mentored engineers on Clean Architecture and state management.'],
+    points: ['Freelance engagement alongside a full-time role: led a Flutter team delivering 8+ cross-platform applications for US-based clients, owning architecture, code review and releases, and mentored engineers on Clean Architecture and state management.'],
   },
   {
     company: 'More-creatives',
