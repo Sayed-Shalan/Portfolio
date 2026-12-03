@@ -377,7 +377,7 @@ export const experience = [
     ],
   },
   {
-    company: 'Web7soft',
+    company: 'Web7soft · Freelance',
     title: 'Flutter Team Lead',
     period: 'Apr 2023 — Jun 2024',
     points: ['Owned architecture and code review for cross-platform Flutter applications for US-based clients, and mentored engineers on Clean Architecture and state management.'],
@@ -385,7 +385,7 @@ export const experience = [
   {
     company: 'More-creatives',
     title: 'Flutter Team Lead',
-    period: 'Nov 2020 — Apr 2024',
+    period: 'Nov 2020 — Apr 2023',
     points: ['Led delivery of cross-platform Android and iOS apps — including Vidume and Sporting Qatar — from architecture through App Store and Google Play release, on a reusable, maintainable component architecture.'],
   },
   {
